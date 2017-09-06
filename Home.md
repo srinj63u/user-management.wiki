@@ -18,6 +18,7 @@ usermgmt.subject = test mail
 
 Testing the application rest-api
 
+1. create user api
 method: post 
 url: http://localhost:8080/userMgmt/users
 header: content-type: application/json
@@ -30,7 +31,8 @@ request body:
 
 response body:
 {"name":"k","email":"a@yahoo.co.in","pincode":"5","links":[{"rel":"/login/7","type":"login"}]}
--------------------------------------------------
+
+2. create login link. this sends login link to the user emailaddress
 method: post 
 url: http://localhost:8080/userMgmt/login/7
 
