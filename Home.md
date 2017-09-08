@@ -36,3 +36,8 @@ response body:
 method: post 
 url: http://localhost:8080/userMgmt/login/7
 
+3. pick the url sent to a@yahoo.co.in and call that api
+method: get
+url: http://localhost:8080/userMgmt/users/7?token=HHHC5kVVS2dAtPywqTC3dDWYAdkJCWyCF+FXk1e2gp8=
+response body:
+{"name":"k","email":"a@yahoo.co.in","pincode":"5","links":[{"rel":"/login/7","type":"login"}]}
